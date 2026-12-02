@@ -33,7 +33,7 @@
             config:
               mode: ptc
           - id: echuan-tools
-            name: dsh-echuan/tools/requester
+            name: '@casper-mars/dsh-echuan/tools/requester'
           - id: task-tools
             name: dsh-agent-base/tools/task-readonly
           - id: tool-fs
