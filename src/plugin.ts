@@ -5,10 +5,10 @@
  * 日志 / fiber 标签，注册语义、回滚、LIFO 卸载、depth gate 一律不变。
  *
  * 宿主层遗留插件：persona 与领域 Skill 现在都由 preset 层的 `uiux-assets`
- * （`dsh-agent-uiux/assets`）注册，所以 `uiux-domain` 已不出现在 `cordis.patch.yml`；
+ * （`@casper-mars/dsh-agent-uiux/assets`）注册，所以 `uiux-domain` 已不出现在 `cordis.patch.yml`；
  * 本插件的 `apply()` 只在被误挂到宿主层时 warn（不再监听 `agents` / 注入 persona）。
  *
- * 领域 Skill 不在本层注册：它随 `preset-uiux` 挂载 `dsh-agent-uiux/assets`，
+ * 领域 Skill 不在本层注册：它随 `preset-uiux` 挂载 `@casper-mars/dsh-agent-uiux/assets`，
  * 注册进该 preset 的 scope 层，这样单 host 装多个角色包时技能不会并成一份。
  * 领域数据来自 `src/domain.ts`，Skill 正文与 frontmatter 由 `src/firmware.ts`
  * 的加载器读取。不引入 tool-subagent / agentPreset 控制面逻辑。

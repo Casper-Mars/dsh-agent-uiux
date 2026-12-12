@@ -1,9 +1,9 @@
-# dsh-agent-uiux bundle patch —— 单一角色：UI/UX 设计师
+# @casper-mars/dsh-agent-uiux bundle patch —— 单一角色：UI/UX 设计师
 #
 # 结构：一次 insert 完成两层装配 —— preset 注册表默认值与唯一的 agent preset（preset-uiux）。
 # persona 与领域 Skill 都由 preset 的 `uiux-assets` 在 agent scope 注册（不再有宿主层插件）。
 #
-# 角色资产（领域 Skill）不在宿主层：preset 的 plugins 首项挂 `dsh-agent-uiux/assets`，
+# 角色资产（领域 Skill）不在宿主层：preset 的 plugins 首项挂 `@casper-mars/dsh-agent-uiux/assets`，
 # 注册进该 preset 的 scope 层，单 host 装多个角色包时技能不会并成一份。
 #
 # 结构由 tests/patch.spec.ts 断言：恰好一个 insert、两条装配、12 项工具面；
@@ -26,7 +26,7 @@
         order: 10
         plugins:
           - id: uiux-assets
-            name: dsh-agent-uiux/assets
+            name: '@casper-mars/dsh-agent-uiux/assets'
           # 工具呈现方式（agent scope 级）：UIUX 也用 PTC，多工具设计流程在 run_code 内组合。
           - id: tool-presentation
             name: '@deepseek-ai/dsh-agent-tool-presentation'

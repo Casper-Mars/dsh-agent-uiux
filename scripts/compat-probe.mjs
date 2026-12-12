@@ -5,7 +5,7 @@
  * Skill 注册、preset roster、模块解析都是挂载期才发生的。本探针补上这一段，
  * 是 `scripts/dsh-compat.sh` 的第二道闸门。
  *
- * 注意 Skill 的可见性不在宿主层断言：领域 Skill 由 `dsh-agent-uiux/assets` 挂在
+ * 注意 Skill 的可见性不在宿主层断言：领域 Skill 由 `@casper-mars/dsh-agent-uiux/assets` 挂在
  * preset 层，宿主 ctx 的 `skills.list()` 看不到它们（这是有意设计）。本探针只验证
  * ① skills 服务契约未变、② preset roster 含本角色、③ preset 声明了资产插件；
  * 真正的逐 preset 可见性由部署侧的验收脚本负责。
@@ -142,9 +142,9 @@ async function main() {
       const own = roster.find((item) => (item.id ?? item.config?.id) === EXPECTED_DEFAULT_PRESET)
       const declared = own?.plugins ?? own?.config?.plugins
       if (Array.isArray(declared)) {
-        const hasAssets = declared.some((entry) => String(entry?.name ?? '').includes('dsh-agent-uiux/assets'))
-        if (hasAssets) pass('preset 声明了角色资产插件 dsh-agent-uiux/assets')
-        else fail('preset 未声明 dsh-agent-uiux/assets：领域 Skill 不会进 preset 层')
+        const hasAssets = declared.some((entry) => String(entry?.name ?? '').includes('@casper-mars/dsh-agent-uiux/assets'))
+        if (hasAssets) pass('preset 声明了角色资产插件 @casper-mars/dsh-agent-uiux/assets')
+        else fail('preset 未声明 @casper-mars/dsh-agent-uiux/assets：领域 Skill 不会进 preset 层')
       }
     }
   } catch (error) {

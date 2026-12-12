@@ -1,10 +1,10 @@
-# AGENTS.md - dsh-agent-uiux
+# AGENTS.md - @casper-mars/dsh-agent-uiux
 
 面向在本仓库工作的 agent 的硬规则。人类安装与使用说明见 [README.md](./README.md)。
 
 ## 1. 这个仓库是什么
 
-`dsh-agent-uiux` 是 dsh 的 UI/UX 设计师领域**原生单包**，产物是「人设 + 8 个只读
+`@casper-mars/dsh-agent-uiux` 是 dsh 的 UI/UX 设计师领域**原生单包**，产物是「人设 + 8 个只读
 Skill + agent preset」，不是业务应用。
 
 - **原生单包**：不依赖任何外部 agent core 包；`dsh plugin add` 装本包即可。

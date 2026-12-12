@@ -1,8 +1,8 @@
-# dsh-agent-uiux
+# @casper-mars/dsh-agent-uiux
 
 > 在本仓库工作的 agent 请先读 [AGENTS.md](./AGENTS.md)。
 
-`dsh-agent-uiux` 是 dsh 的 **UI/UX 设计师领域原生单包**：装这一个包，就能得到
+`@casper-mars/dsh-agent-uiux` 是 dsh 的 **UI/UX 设计师领域原生单包**：装这一个包，就能得到
 
 - **设计师 persona**：由 preset 层的 `uiux-assets` 注册进该 preset 的 system prompt，随 preset 组合启停；
 - **8 个只读领域 Skill**：方向定位 → 设计智能推荐 → 设计系统 → 前端品味层 → 线框 → 效果图 → 评审 → 交接；

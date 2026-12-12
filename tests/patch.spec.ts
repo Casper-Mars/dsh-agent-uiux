@@ -23,7 +23,7 @@ const PRESET_PACKAGE = '@deepseek-ai/dsh-agent-preset'
 
 /** 工具面契约：顺序、id、npm 包名都固定，不多不少。 */
 const EXPECTED_PLUGINS = [
-  { id: 'uiux-assets', name: 'dsh-agent-uiux/assets' },
+  { id: 'uiux-assets', name: '@casper-mars/dsh-agent-uiux/assets' },
   { id: 'tool-presentation', name: '@deepseek-ai/dsh-agent-tool-presentation' },
   { id: 'echuan-tools', name: '@casper-mars/dsh-echuan/tools/requester' },
   { id: 'task-tools', name: 'dsh-agent-base/tools/task-readonly' },
