@@ -26,7 +26,7 @@ const EXPECTED_PLUGINS = [
   { id: 'uiux-assets', name: '@casper-mars/dsh-agent-uiux/assets' },
   { id: 'tool-presentation', name: '@deepseek-ai/dsh-agent-tool-presentation' },
   { id: 'echuan-tools', name: '@casper-mars/dsh-echuan/tools/requester' },
-  { id: 'task-tools', name: 'dsh-agent-base/tools/task-readonly' },
+  { id: 'task-tools', name: '@casper-mars/dsh-agent-base/tools/task-readonly' },
   { id: 'tool-fs', name: '@deepseek-ai/dsh-tool-fs' },
   { id: 'tool-bash', name: '@deepseek-ai/dsh-tool-bash' },
   { id: 'tool-jobs', name: '@deepseek-ai/dsh-tool-jobs' },
@@ -187,6 +187,6 @@ describe('工具面 preset 化', () => {
   it('uiux 挂 echuan requester + core task-readonly', () => {
     const names = presetPlugins().map((item) => item.name)
     expect(names).toContain('@casper-mars/dsh-echuan/tools/requester')
-    expect(names).toContain('dsh-agent-base/tools/task-readonly')
+    expect(names).toContain('@casper-mars/dsh-agent-base/tools/task-readonly')
   })
 })
